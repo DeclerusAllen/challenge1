@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MainApp());
+  runApp(MainApp());
 }
 
 class MainApp extends StatelessWidget {
-  const MainApp({super.key});
-
+  
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -14,17 +13,15 @@ class MainApp extends StatelessWidget {
       title: 'Navigation Demo',
       initialRoute: '/',
       routes: {
-        '/': (context) => const ScreenA(),
-        '/b': (context) => const ScreenB(),
-        '/c': (context) => const ScreenC(),
+        '/': (context) => ScreenA(),
+        '/b': (context) => ScreenB(),
+        '/c': (context) => ScreenC(),
       },
     );
   }
 }
 
 class ScreenA extends StatelessWidget {
-  const ScreenA({super.key});
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -56,8 +53,6 @@ class ScreenA extends StatelessWidget {
 }
 
 class ScreenB extends StatelessWidget {
-  const ScreenB({super.key});
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -77,8 +72,6 @@ class ScreenB extends StatelessWidget {
 }
 
 class ScreenC extends StatelessWidget {
-  const ScreenC({super.key});
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
